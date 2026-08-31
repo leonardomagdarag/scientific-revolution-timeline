@@ -1,6 +1,8 @@
 import { HistoricalEra } from '../types';
 
 // Keep only the fields shown by the timeline and details drawer.
+const imagePath = (name: string) => `${import.meta.env.BASE_URL}images/${name}`;
+
 export const HISTORICAL_ERAS: HistoricalEra[] = [
   {
     id: 'sumeria',
@@ -11,7 +13,7 @@ export const HISTORICAL_ERAS: HistoricalEra[] = [
     summary: 'The Sumerians developed writing, irrigation, standardized measurement, and the mechanical wheel between the Tigris and Euphrates rivers.',
     location: 'Southern Mesopotamia',
     accentColor: '#d97706',
-    bgImageUrl: '/images/sumeria.jpg',
+    bgImageUrl: imagePath('sumeria.jpg'),
     ambientTone: 'desert-wind',
     keyEventsAchievements: [
       { title: 'Cuneiform script', periodOrDate: 'c. 3400 BCE', category: 'Information', description: 'Clay tablets turned spoken records into durable writing for trade, law, and administration.' },
@@ -32,7 +34,7 @@ export const HISTORICAL_ERAS: HistoricalEra[] = [
     summary: 'Babylonian scholars developed positional mathematics, geometry, and detailed astronomical predictions along the Euphrates.',
     location: 'Central-Southern Mesopotamia',
     accentColor: '#0284c7',
-    bgImageUrl: '/images/babylonia.jpg',
+    bgImageUrl: imagePath('babylonia.jpg'),
     ambientTone: 'chimes',
     keyEventsAchievements: [
       { title: 'Base-60 mathematics', periodOrDate: 'c. 1800 BCE', category: 'Mathematics', description: 'Place-value arithmetic supported fractions, equations, measurement, and trade.' },
@@ -53,7 +55,7 @@ export const HISTORICAL_ERAS: HistoricalEra[] = [
     summary: 'Egyptian engineers and physicians used geometry, papyrus, water clocks, and clinical records along the Nile.',
     location: 'Nile River Valley',
     accentColor: '#eab308',
-    bgImageUrl: '/images/egypt.jpg',
+    bgImageUrl: imagePath('egypt.jpg'),
     ambientTone: 'nile-water',
     keyEventsAchievements: [
       { title: 'Papyrus writing', periodOrDate: 'c. 3000 BCE', category: 'Information', description: 'Papyrus made writing lighter and easier to carry than clay or stone.' },
@@ -74,7 +76,7 @@ export const HISTORICAL_ERAS: HistoricalEra[] = [
     summary: 'Greek philosophers and Roman engineers advanced formal proof, natural philosophy, mechanics, and large-scale infrastructure.',
     location: 'Mediterranean Basin',
     accentColor: '#06b6d4',
-    bgImageUrl: '/images/greek-roman.jpg',
+    bgImageUrl: imagePath('greek-roman.jpg'),
     ambientTone: 'lyre',
     keyEventsAchievements: [
       { title: 'Euclidean geometry', periodOrDate: 'c. 300 BCE', category: 'Mathematics', description: 'Axioms and proofs created a lasting framework for deductive mathematics.' },
@@ -95,7 +97,7 @@ export const HISTORICAL_ERAS: HistoricalEra[] = [
     summary: 'Across many dynasties, China developed papermaking, printing, gunpowder, the compass, and sophisticated metalworking.',
     location: 'East Asia',
     accentColor: '#10b981',
-    bgImageUrl: '/images/china.jpg',
+    bgImageUrl: imagePath('china.jpg'),
     ambientTone: 'temple-bell',
     keyEventsAchievements: [
       { title: 'Papermaking and printing', periodOrDate: 'c. 100 CE – 1040 CE', category: 'Information', description: 'Paper and movable type lowered the cost of copying and sharing knowledge.' },
@@ -116,7 +118,7 @@ export const HISTORICAL_ERAS: HistoricalEra[] = [
     summary: 'Scholars across Afro-Eurasia translated, tested, and extended knowledge in optics, mathematics, medicine, and printing.',
     location: 'Afro-Eurasia',
     accentColor: '#f59e0b',
-    bgImageUrl: '/images/medieval.jpg',
+    bgImageUrl: imagePath('medieval.jpg'),
     ambientTone: 'monastery-chant',
     keyEventsAchievements: [
       { title: 'Experimental optics', periodOrDate: 'c. 1020 CE', category: 'Physics', description: 'Ibn al-Haytham used experiments to explain vision, reflection, and refraction.' },
@@ -137,7 +139,7 @@ export const HISTORICAL_ERAS: HistoricalEra[] = [
     summary: 'Modern science unified observation and mathematics across physics, medicine, electricity, computing, and space exploration.',
     location: 'Global research institutions',
     accentColor: '#6366f1',
-    bgImageUrl: '/images/modern.jpg',
+    bgImageUrl: imagePath('modern.jpg'),
     ambientTone: 'clockwork',
     keyEventsAchievements: [
       { title: 'The scientific method', periodOrDate: 'c. 1600s', category: 'Physics', description: 'Controlled observation and mathematical models transformed the study of nature.' },
@@ -158,7 +160,7 @@ export const HISTORICAL_ERAS: HistoricalEra[] = [
     summary: 'The Scientific Revolution is also a story about how small human choices grew into the world we live in today.',
     location: 'Our shared world',
     accentColor: '#fbbf24',
-    bgImageUrl: '/images/modern.jpg',
+    bgImageUrl: imagePath('modern.jpg'),
     ambientTone: 'clockwork',
     keyEventsAchievements: [],
     contributionImpact: [],

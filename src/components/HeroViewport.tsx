@@ -34,14 +34,14 @@ const FALLBACK_BACKGROUNDS: Record<string, string> = {
 };
 
 const ALTERNATE_PATHS: Record<string, string[]> = {
-  sumeria: ['/images/sumeria.jpg', '/sumeria.jpg', '/src/images/sumeria.jpg'],
-  babylonia: ['/images/babylonia.jpg', '/babylonia.jpg', '/src/images/babylonia.jpg'],
-  egypt: ['/images/egypt.jpg', '/images/egyot.jpg', '/egypt.jpg', '/egyot.jpg', '/src/images/egypt.jpg'],
-  'greco-roman': ['/images/greek-roman.jpg', '/images/greco-roman.jpg', '/greek-roman.jpg', '/src/images/greek-roman.jpg'],
-  china: ['/images/china.jpg', '/images/chhina.jpg', '/china.jpg', '/chhina.jpg', '/src/images/china.jpg'],
-  medieval: ['/images/medieval.jpg', '/medieval.jpg', '/src/images/medieval.jpg'],
-  modern: ['/images/modern.jpg', '/modern.jpg', '/src/images/modern.jpg'],
-  conclusion: ['/images/modern.jpg', '/modern.jpg', '/src/images/modern.jpg'],
+  sumeria: [`${import.meta.env.BASE_URL}images/sumeria.jpg`],
+  babylonia: [`${import.meta.env.BASE_URL}images/babylonia.jpg`],
+  egypt: [`${import.meta.env.BASE_URL}images/egypt.jpg`],
+  'greco-roman': [`${import.meta.env.BASE_URL}images/greek-roman.jpg`],
+  china: [`${import.meta.env.BASE_URL}images/china.jpg`],
+  medieval: [`${import.meta.env.BASE_URL}images/medieval.jpg`],
+  modern: [`${import.meta.env.BASE_URL}images/modern.jpg`],
+  conclusion: [`${import.meta.env.BASE_URL}images/modern.jpg`],
 };
 
 export const HeroViewport: React.FC<HeroViewportProps> = ({

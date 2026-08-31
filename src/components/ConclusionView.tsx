@@ -9,7 +9,7 @@ export const ConclusionView: React.FC<ConclusionViewProps> = ({ conclusion }) =>
   <main className="relative z-20 flex h-full w-full items-start justify-center overflow-y-auto bg-stone-950 px-6 pb-28 pt-36 text-stone-200 sm:px-12 sm:pt-40">
     <div
       className="pointer-events-none fixed inset-0 -z-10 scale-110 bg-cover bg-center opacity-35 blur-2xl"
-      style={{ backgroundImage: "url('/images/modern.jpg')" }}
+      style={{ backgroundImage: `url('${import.meta.env.BASE_URL}images/modern.jpg')` }}
       aria-hidden="true"
     />
     <div className="pointer-events-none fixed inset-0 -z-10 bg-stone-950/75" aria-hidden="true" />
